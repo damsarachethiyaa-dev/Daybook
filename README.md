@@ -50,6 +50,8 @@ Everything runs **100% on your machine**. No account, no cloud, no subscription,
 
 ## 📸 Screenshots
 
+The trades in these pictures are made-up examples.
+
 ### 📅 The P&L Calendar
 Green = profitable day · Red border + 🔒 = locked past days · Glowing cell = today · Red badges = high-impact news count
 
