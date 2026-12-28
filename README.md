@@ -217,7 +217,7 @@ Daybook/
 
 ## 📄 License
 
-No license has been chosen yet — all rights reserved by the author for now.
+[MIT](LICENSE). You may use, change and share the code, as long as the copyright notice stays with it.
 
 ---
 
